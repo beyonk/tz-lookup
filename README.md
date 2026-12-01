@@ -46,6 +46,18 @@ alert(tzlookup(42.7235, -73.6931)); // alerts "America/New_York"
     please open an issue (or, better yet, submit a pull request with a failing
     test) and I'll see what I can do to increase the accuracy for you.
 
+GitHub Packages access
+----------------------
+
+Private `@beyonk/*` packages are hosted on GitHub Packages. To install this repo's dependencies, authenticate once per machine with the GitHub CLI:
+
+```sh
+gh auth refresh -h github.com -s read:packages
+npm config set //npm.pkg.github.com/:_authToken "$(gh auth token)"
+```
+
+This saves the token in your user `~/.npmrc`, which pnpm also reads. Never add it to this repo's `.npmrc`. If `gh` says you aren't logged in, run `gh auth login` first. If installs later fail with a 401, run the second command again.
+
 Sources
 -------
 Timezone data is sourced from Evan Siroky's [timezone-boundary-builder][tbb].
