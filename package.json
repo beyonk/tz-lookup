@@ -6,6 +6,14 @@
     "name": "The Dark Sky Company"
   },
   "description": "fast time zone lookup",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyonk/tz-lookup.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://npm.pkg.github.com"
+  },
   "devDependencies": {
     "mocha": "*",
     "pkg-pr-new": "^0.0.88",
@@ -17,7 +25,6 @@
     "time zone"
   ],
   "main": "tz.js",
-  "repository": "https://github.com/beyonk/tz-lookup.git",
   "scripts": {
     "test": "mocha"
   },
